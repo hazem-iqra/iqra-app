@@ -166,11 +166,11 @@ footer{text-align:center;padding:34px 20px 44px;color:#4a5a5d;font-size:.95rem}
 <script>addEventListener("load",function(){var c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType||""))return;var s=document.createElement("style");s.textContent='@font-face{font-family:Taj;src:url(21-f2.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:Taj;src:url(22-f3.woff2) format("woff2");font-weight:800;font-display:swap}body{font-family:Taj,Tahoma,"Segoe UI",system-ui,sans-serif}';setTimeout(function(){document.head.appendChild(s)},1500)})</script><script>(function(){var B="https://abacus.jasoncameron.dev/hit/iqra-01e26c4be743/",F="",S=localStorage;
 function hit(k){try{fetch(B+k,{mode:"no-cors",keepalive:true}).catch(function(){})}catch(e){}}
 try{hit("visits");if(!S.iq_u){S.iq_u=1;hit("uniq")}}catch(e){}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.btn");if(a)hit("dl")});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.btn");if(a)hit("downloads")});
 var st=document.getElementById("stars"),bs=st.children,rt=document.getElementById("rtxt"),f=document.getElementById("msgf");
 function paint(n){for(var i=0;i<5;i++)bs[i].className=i<n?"on":""}
 var old=+(S.iq_r||0);if(old){paint(old);rt.textContent="شكرًا لتقييمك"}
-st.addEventListener("click",function(e){var n=+(e.target.dataset||{}).n;if(!n)return;paint(n);if(!S.iq_r){hit("s"+n);S.iq_r=n;rt.textContent="شكرًا لتقييمك"}else{rt.textContent="سبق أن قيّمت، شكرًا لك"}});
+st.addEventListener("click",function(e){var n=+(e.target.dataset||{}).n;if(!n)return;paint(n);if(!S.iq_r){hit("star"+n);S.iq_r=n;rt.textContent="شكرًا لتقييمك"}else{rt.textContent="سبق أن قيّمت، شكرًا لك"}});
 if(F){f.style.display="block";f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);d.append("access_key",F);d.append("subject","رسالة جديدة من صفحة اقرأ");var o=document.getElementById("ok");o.textContent="جارٍ الإرسال...";fetch("https://api.web3forms.com/submit",{method:"POST",body:d}).then(function(r){return r.json()}).then(function(j){if(j.success){o.textContent="وصلت رسالتك، شكرًا لك";f.reset()}else o.textContent="تعذّر الإرسال، حاول لاحقًا"}).catch(function(){o.textContent="تعذّر الإرسال، تأكد من الاتصال"})})}
 })()</script>
 </body></html>
