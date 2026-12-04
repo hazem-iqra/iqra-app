@@ -141,6 +141,17 @@ footer{text-align:center;padding:34px 20px 44px;color:#4a5a5d;font-size:.95rem}
   <h2 style="margin-top:0">ما رأيك في اقرأ؟</h2>
   <div class="stars" id="stars" role="group" aria-label="التقييم"><button type="button" data-n="1" aria-label="نجمة">&#9733;</button><button type="button" data-n="2" aria-label="نجمتان">&#9733;</button><button type="button" data-n="3" aria-label="3 نجوم">&#9733;</button><button type="button" data-n="4" aria-label="4 نجوم">&#9733;</button><button type="button" data-n="5" aria-label="5 نجوم">&#9733;</button></div>
   <small id="rtxt">اضغط على عدد النجوم الذي تراه مناسبًا</small>
+  <form id="msgf">
+   <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+   <label for="mt">نوع الرسالة</label>
+   <select id="mt" name="type"><option>تعليق</option><option>شكوى</option><option>اقتراح</option></select>
+   <label for="mm">رسالتك</label>
+   <textarea id="mm" name="message" required maxlength="1500"></textarea>
+   <label for="mn">اسمك (اختياري)</label>
+   <input id="mn" name="name" maxlength="60">
+   <button type="submit">إرسال</button>
+   <div id="ok" role="status"></div>
+   <small style="margin-top:8px">رسالتك تصل إلى صاحب التطبيق فقط ولا تُنشر.</small>
  </div>
 </div></section>
 
@@ -156,7 +167,7 @@ footer{text-align:center;padding:34px 20px 44px;color:#4a5a5d;font-size:.95rem}
  <div class="by"><img loading="lazy" decoding="async" src="img/10-i10.webp" alt=""><span>صُنع بواسطة حازم</span></div>
  <div style="margin-top:6px">جميع الحقوق محفوظة للمؤلف &copy; ٢٠٢٦</div>
 </footer>
-<script>addEventListener("load",function(){var c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType||""))return;var s=document.createElement("style");s.textContent='@font-face{font-family:Taj;src:url(img/11-f2.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:Taj;src:url(img/12-f3.woff2) format("woff2");font-weight:800;font-display:swap}body{font-family:Taj,Tahoma,"Segoe UI",system-ui,sans-serif}';setTimeout(function(){document.head.appendChild(s)},1500)})</script><script>(function(){var B="https://abacus.jasoncameron.dev/hit/iqra-01e26c4be743/",F="",S=localStorage;
+<script>addEventListener("load",function(){var c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType||""))return;var s=document.createElement("style");s.textContent='@font-face{font-family:Taj;src:url(img/11-f2.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:Taj;src:url(img/12-f3.woff2) format("woff2");font-weight:800;font-display:swap}body{font-family:Taj,Tahoma,"Segoe UI",system-ui,sans-serif}';setTimeout(function(){document.head.appendChild(s)},1500)})</script><script>(function(){var B="https://abacus.jasoncameron.dev/hit/iqra-01e26c4be743/",F="17587e69-5948-4002-9cc3-b95e374102ca",S=localStorage;
 function hit(k){try{fetch(B+k,{mode:"no-cors",keepalive:true}).catch(function(){})}catch(e){}}
 try{hit("visits");if(!S.iq_u){S.iq_u=1;hit("uniq")}}catch(e){}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.btn");if(a)hit("downloads")});
